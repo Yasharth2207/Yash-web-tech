@@ -16,8 +16,10 @@ Each link shows one page without the site's own header and footer, so it sits cl
 | Learning / HTML | https://yasharth2207.github.io/Yash-web-tech/?page=html&embed=1 |
 | Learning / CSS | https://yasharth2207.github.io/Yash-web-tech/?page=css&embed=1 |
 | Learning / JavaScript | https://yasharth2207.github.io/Yash-web-tech/?page=javascript&embed=1 |
+| Learning / React | https://yasharth2207.github.io/Yash-web-tech/?page=react&embed=1 |
 | Learning / Node.js | https://yasharth2207.github.io/Yash-web-tech/?page=nodejs&embed=1 |
 | Learning / MongoDB | https://yasharth2207.github.io/Yash-web-tech/?page=mongodb&embed=1 |
+| Learning / WAMP Server | https://yasharth2207.github.io/Yash-web-tech/?page=wamp&embed=1 |
 | Assignments | https://yasharth2207.github.io/Yash-web-tech/?page=assignments&embed=1 |
 | Project | https://yasharth2207.github.io/Yash-web-tech/?page=project&embed=1 |
 | Project / Problem Statement & Objective | https://yasharth2207.github.io/Yash-web-tech/?page=problem&embed=1 |

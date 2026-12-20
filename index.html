@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yashartha Web Technologies portfolio</title>
-<meta name="claude:search" content="A student's Web Technologies course portfolio website with pages for About Me, Learning (HTML, CSS, JavaScript, Node.js, MongoDB), Assignments, the Learnify student portal project and DevOps certifications. Cobalt-blue and white design with an illustrated laptop, UML diagrams and an interactive preview of the project. Similar to a Google Sites e-portfolio.">
+<meta name="claude:search" content="A student's Web Technologies course portfolio website with pages for About Me, Learning (HTML, CSS, JavaScript, React, Node.js, MongoDB, WAMP Server), Assignments, the Learnify student portal project and DevOps certifications. Cobalt-blue and white design with an illustrated laptop, UML diagrams and an interactive preview of the project. Similar to a Google Sites e-portfolio.">
 <script>if(/[?&]embed/.test(location.search))document.documentElement.classList.add("embed")</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -52,7 +52,7 @@ nav.main a.on{background:var(--sun);color:#0f1630}
     </nav>
   </div>
   <nav class="sub scroll" id="sub-learning" aria-label="Learning pages">
-    <a href="#learning">Overview</a><a href="#html">HTML</a><a href="#css">CSS</a><a href="#javascript">JavaScript</a><a href="#nodejs">Node.js</a><a href="#mongodb">MongoDB</a>
+    <a href="#learning">Overview</a><a href="#html">HTML</a><a href="#css">CSS</a><a href="#javascript">JavaScript</a><a href="#react">React</a><a href="#nodejs">Node.js</a><a href="#mongodb">MongoDB</a><a href="#wamp">WAMP Server</a>
   </nav>
   <nav class="sub scroll" id="sub-project" aria-label="Project pages">
     <a href="#project">Overview</a><a href="#problem">Problem statement &amp; objective</a><a href="#stakeholders">Stakeholders</a><a href="#requirements">Requirements specification</a><a href="#design">Design of system</a><a href="#modules">Modules</a><a href="#demo">Demo</a><a href="#contributions">My contributions &amp; learnings</a>
@@ -131,7 +131,7 @@ nav.main a.on{background:var(--sun);color:#0f1630}
     <h2>What you'll find here</h2>
     <div class="find">
       <a class="tile" href="#about"><h3>About me</h3><p>Who I am, my details and the skills I am building.</p></a>
-      <a class="tile" href="#learning"><h3>Learning</h3><p>HTML, CSS, JavaScript, Node.js and MongoDB: the concepts and where each one shows up in my project.</p></a>
+      <a class="tile" href="#learning"><h3>Learning</h3><p>HTML, CSS, JavaScript, React, Node.js, MongoDB and WAMP Server: the concepts and where each one fits in my project.</p></a>
       <a class="tile" href="#assignments"><h3>Assignments</h3><p>Requirements, sprint planning, UML and architecture, testing, SRS and Review-1.</p></a>
       <a class="tile" href="#project"><h3>Project: Learnify</h3><p>Problem, stakeholders, requirements, design, modules, a live demo and my contributions.</p></a>
       <a class="tile" href="#devops"><h3>DevOps</h3><p>Three Infosys Springboard certifications and how DevOps practice applies to Learnify.</p></a>
@@ -172,7 +172,7 @@ th{font-weight:600;color:var(--mute);font-size:14px}
       <p>I'm a third-semester student of Computer Science Engineering (Artificial Intelligence) at KLE Technological University, Hubballi. In the Web Technologies course I moved from static HTML pages to a full web application with a Node.js server, a REST API and a MongoDB database.</p>
       <p>On our course project, Learnify, I worked as the frontend developer: the screens students see, how they respond on phones and laptops, and how they talk to the API. I enjoy turning a requirement into an interface that feels obvious to use.</p>
       <h3 style="margin-top:24px">Skills I'm building</h3>
-      <ul class="chips"><li>HTML5</li><li>CSS3 and responsive design</li><li>JavaScript (ES6+)</li><li>Fetch API and REST</li><li>Node.js</li><li>MongoDB</li><li>Git and GitHub</li><li>Agile / Scrum</li><li>Jenkins and DevOps basics</li></ul>
+      <ul class="chips"><li>HTML5</li><li>CSS3 and responsive design</li><li>JavaScript (ES6+)</li><li>React</li><li>Fetch API and REST</li><li>Node.js</li><li>MongoDB</li><li>WAMP Server (Apache, MySQL, PHP)</li><li>Git and GitHub</li><li>Agile / Scrum</li><li>Jenkins and DevOps basics</li></ul>
     </div>
     <div>
       <div class="box">
@@ -197,14 +197,12 @@ th{font-weight:600;color:var(--mute);font-size:14px}
 
 <!-- ================= LEARNING ================= -->
 <style>
-.stackflow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:8px 0 28px}
+.stackflow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin:8px 0 28px}
 .stackflow a{display:block;text-decoration:none;color:#fff;background:var(--blue);border-radius:14px;padding:18px 16px;min-height:130px;position:relative}
-.stackflow a:nth-child(2){background:#1d44d6}.stackflow a:nth-child(3){background:#1636b0}.stackflow a:nth-child(4){background:#122a8a}.stackflow a:nth-child(5){background:#0f1f66}
+.stackflow a:nth-child(2){background:#1d44d6}.stackflow a:nth-child(3){background:#1636b0}.stackflow a:nth-child(4){background:#122a8a}.stackflow a:nth-child(5){background:#0f1f66}.stackflow a:nth-child(6){background:#0c1850}.stackflow a:nth-child(7){background:#0f1630;border:2px solid var(--sun)}
 .stackflow b{font:700 22px "Space Grotesk",sans-serif;display:block;margin-bottom:6px}
 .stackflow span{font-size:14px;color:#dfe5ff}
-.stackflow small{position:absolute;right:14px;top:16px;background:var(--sun);color:#0f1630;border-radius:999px;padding:2px 10px;font-weight:600;font-size:13px}
-@media(max-width:820px){.stackflow{grid-template-columns:1fr 1fr}}
-@media(max-width:460px){.stackflow{grid-template-columns:1fr}}
+.stackflow small{display:inline-block;margin-bottom:10px;background:var(--sun);color:#0f1630;border-radius:999px;padding:2px 10px;font-weight:600;font-size:13px}
 .learn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,3vw,40px);align-items:start}
 @media(max-width:900px){.learn{grid-template-columns:1fr}}
 .learn ul{padding-left:20px}.learn li{margin-bottom:6px}
@@ -224,10 +222,12 @@ th{font-weight:600;color:var(--mute);font-size:14px}
       <a href="#html"><small>Client</small><b>HTML</b><span>Structure and meaning of every Learnify view</span></a>
       <a href="#css"><small>Client</small><b>CSS</b><span>Branch colours, responsive grids, light and dark themes</span></a>
       <a href="#javascript"><small>Client</small><b>JavaScript</b><span>DOM updates, events and fetch calls to the API</span></a>
+      <a href="#react"><small>Client</small><b>React</b><span>Components and state for a dashboard UI</span></a>
       <a href="#nodejs"><small>Server</small><b>Node.js</b><span>HTTP server, static files and REST routes</span></a>
       <a href="#mongodb"><small>Data</small><b>MongoDB</b><span>Catalog and student progress collections</span></a>
+      <a href="#wamp"><small>Local stack</small><b>WAMP Server</b><span>Apache, MySQL and PHP on Windows</span></a>
     </div>
-    <p style="max-width:48em">A request in Learnify travels this whole path: the browser renders the HTML page styled by CSS, JavaScript calls <code>/api/progress/:roll</code>, the Node.js server validates it and reads or writes the <code>students</code> collection in MongoDB, then JSON comes back and the dashboard redraws.</p>
+    <p style="max-width:48em">WAMP Server is the other way I learned to run a site on my own machine: Apache serves PHP pages that store data in MySQL, a relational alternative to Learnify's Node.js and MongoDB stack. A request in Learnify travels this whole path: the browser renders the HTML page styled by CSS, JavaScript calls <code>/api/progress/:roll</code>, the Node.js server validates it and reads or writes the <code>students</code> collection in MongoDB, then JSON comes back and the dashboard redraws.</p>
   </div></div>
 </section>
 
@@ -344,7 +344,63 @@ async function saveProgress(state) {
 const percent = (done, total) =>
   total ? Math.round((done / total) * 100) : 0;</code></pre></div>
   </div>
-  <div class="wrap pn"><a href="#css">← CSS</a><a href="#nodejs">Node.js →</a></div></div>
+  <div class="wrap pn"><a href="#css">← CSS</a><a href="#react">React →</a></div></div>
+</section>
+
+<section class="view" id="v-react" hidden>
+  <div class="band pagehead"><div class="wrap"><h1>React</h1><p>A JavaScript library for building user interfaces out of small, reusable components that redraw themselves when their data changes.</p></div></div>
+  <div class="band"><div class="wrap learn">
+    <div>
+      <h2>What I learned</h2>
+      <ul>
+        <li>Creating a project with Vite (or Create React App) and running it with <code>npm run dev</code>.</li>
+        <li>JSX: writing HTML-like markup inside JavaScript, with <code>className</code> and <code>{ }</code> for expressions.</li>
+        <li>Function components and props for passing data from parent to child.</li>
+        <li>State with <code>useState</code>, and side effects such as API calls with <code>useEffect</code>.</li>
+        <li>Rendering lists with <code>map()</code> and a unique <code>key</code>, and conditional rendering.</li>
+        <li>Handling events and controlled form inputs.</li>
+        <li>Routing between views with React Router.</li>
+      </ul>
+      <div class="use"><b>In Learnify:</b> our architecture document lists React as an option for the client tier. Learnify's views map naturally onto components: a <code>Dashboard</code> with a progress ring and <code>StatTile</code> components, a <code>SubjectCard</code> for each subject, and a <code>CompanyCard</code> for each recruiter. The first release uses plain JavaScript; moving the front end to React is a natural next step.</div>
+    </div>
+    <div class="code"><div class="bar"><span>Example: a Learnify dashboard as React components</span><button class="copy" type="button">Copy</button></div>
+<pre><code>import { useEffect, useState } from "react";
+
+function StatTile({ value, label }) {
+  return (
+    &lt;div className="tile"&gt;
+      &lt;b&gt;{value}&lt;/b&gt;&lt;span&gt;{label}&lt;/span&gt;
+    &lt;/div&gt;
+  );
+}
+
+export default function Dashboard({ roll }) {
+  const [progress, setProgress] = useState(null);
+
+  useEffect(() =&gt; {
+    fetch(`/api/progress/${roll}`)
+      .then((res) =&gt; res.json())
+      .then(setProgress);
+  }, [roll]);
+
+  if (!progress) return &lt;p&gt;Loading…&lt;/p&gt;;
+
+  const done = Object.keys(progress.done).length;
+  return (
+    &lt;section&gt;
+      &lt;h2&gt;Hi {progress.user.name}&lt;/h2&gt;
+      &lt;StatTile value={done} label="Subjects completed" /&gt;
+      &lt;StatTile value={progress.sems.length} label="Semesters enrolled" /&gt;
+      &lt;ul&gt;
+        {progress.add.map((course) =&gt; (
+          &lt;li key={course}&gt;{course}&lt;/li&gt;
+        ))}
+      &lt;/ul&gt;
+    &lt;/section&gt;
+  );
+}</code></pre></div>
+  </div>
+  <div class="wrap pn"><a href="#javascript">← JavaScript</a><a href="#nodejs">Node.js →</a></div></div>
 </section>
 
 <section class="view" id="v-nodejs" hidden>
@@ -381,7 +437,7 @@ const percent = (done, total) =>
 // Roll numbers: 3–20 letters/digits, e.g. 01FE25BEC029
 const validRoll = (roll) =&gt; /^[A-Za-z0-9]{3,20}$/.test(roll);</code></pre></div>
   </div>
-  <div class="wrap pn"><a href="#javascript">← JavaScript</a><a href="#mongodb">MongoDB →</a></div></div>
+  <div class="wrap pn"><a href="#react">← React</a><a href="#mongodb">MongoDB →</a></div></div>
 </section>
 
 <section class="view" id="v-mongodb" hidden>
@@ -421,7 +477,49 @@ const validRoll = (roll) =&gt; /^[A-Za-z0-9]{3,20}$/.test(roll);</code></pre></d
 await db.collection("subjects")
   .createIndex({ branch: 1, semester: 1, order: 1 });</code></pre></div>
   </div>
-  <div class="wrap pn"><a href="#nodejs">← Node.js</a><a href="#project">Project →</a></div></div>
+  <div class="wrap pn"><a href="#nodejs">← Node.js</a><a href="#wamp">WAMP Server →</a></div></div>
+</section>
+
+<section class="view" id="v-wamp" hidden>
+  <div class="band pagehead"><div class="wrap"><h1>WAMP Server</h1><p>WAMP stands for Windows, Apache, MySQL and PHP: a package that turns a Windows PC into a local web server for building and testing dynamic sites.</p></div></div>
+  <div class="band"><div class="wrap learn">
+    <div>
+      <h2>What I learned</h2>
+      <ul>
+        <li>Installing WampServer and reading its tray icon: green means all services are running, orange means some are, red means none.</li>
+        <li>Putting project folders in <code>C:\wamp64\www</code> and opening them at <code>http://localhost/</code>.</li>
+        <li>Apache as the web server (port 80), PHP as the server-side language, and MySQL / MariaDB as the database (port 3306).</li>
+        <li>Creating databases and tables, and running SQL queries, in phpMyAdmin.</li>
+        <li>Handling HTML form submissions in PHP with <code>$_POST</code> and connecting to MySQL with <code>mysqli</code> or PDO.</li>
+        <li>Using prepared statements to block SQL injection.</li>
+        <li>Fixing common problems, such as port 80 already being used by another program.</li>
+      </ul>
+      <div class="use"><b>Compared with Learnify:</b> Learnify runs on Node.js with MongoDB, and its design documents list a relational database (MySQL or PostgreSQL) as the other option. On WAMP the same features would be PHP pages on Apache, with tables such as <code>students</code>, <code>subjects</code> and <code>enrollments</code> in MySQL. A unique key on (student, semester) would block duplicate enrollment in the database itself.</div>
+    </div>
+    <div class="code"><div class="bar"><span>Example: marking a subject completed with PHP and MySQL</span><button class="copy" type="button">Copy</button></div>
+<pre><code>&lt;?php
+// save-progress.php in C:\wamp64\www\learnify
+$db = new mysqli("localhost", "root", "", "learnify");
+if ($db-&gt;connect_error) {
+    http_response_code(500);
+    exit("Database connection failed");
+}
+
+$roll    = $_POST["roll"];
+$subject = $_POST["subject"];
+
+// Prepared statement: safe from SQL injection
+$stmt = $db-&gt;prepare(
+    "INSERT IGNORE INTO completed_subjects (roll, subject)
+     VALUES (?, ?)"
+);
+$stmt-&gt;bind_param("ss", $roll, $subject);
+$stmt-&gt;execute();
+
+echo json_encode(["saved" =&gt; true]);
+?&gt;</code></pre></div>
+  </div>
+  <div class="wrap pn"><a href="#mongodb">← MongoDB</a><a href="#project">Project →</a></div></div>
 </section>
 
 <!-- ================= ASSIGNMENTS ================= -->
@@ -903,7 +1001,7 @@ $("nfrt").tBodies[0].innerHTML=NFR.map(([i,a,t])=>`<tr><td><b>${i}</b></td><td>$
 $("modlist").innerHTML=MOD.map(([i,n,d,tr,path])=>`<article><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${path}"/></svg></div><div><small>${i}</small><h3>${esc(n)}</h3><p>${esc(d)}</p><p style="margin-top:8px;font-size:13px"><b>Traces to</b> ${esc(tr)}</p></div></article>`).join("");
 
 /* ---------- router ---------- */
-const GROUP={learning:["learning","html","css","javascript","nodejs","mongodb"],project:["project","problem","stakeholders","requirements","design","modules","demo","contributions"]};
+const GROUP={learning:["learning","html","css","javascript","react","nodejs","mongodb","wamp"],project:["project","problem","stakeholders","requirements","design","modules","demo","contributions"]};
 const views=[...document.querySelectorAll(".view")].map(v=>v.id.slice(2));
 function route(){
   let r=location.hash.slice(1)||new URLSearchParams(location.search).get("page")||"";if(!views.includes(r))r="home";
